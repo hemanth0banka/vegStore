@@ -1,0 +1,115 @@
+body{
+    display : flex;
+    flex-flow : column;
+    font-family: georgia;
+    font-weight : 'bold';
+    align-items : center;
+    background-image : url("/Gemini_Generated_Image_j4pvqxj4pvqxj4pv.png") ;
+    background-attachment: fixed;
+}
+form
+{
+  background-color : whitesmoke;
+    display : flex;
+    flex-flow : column;
+    margin : 10px;
+    padding : 30px;
+    box-shadow : 5px 5px 15px rgba(0,0,0.5);
+    border-radius : 30px;
+    width : 40%;
+    gap : 10px;
+}
+form > button
+{
+  align-self : center;
+  width : 20%;
+  padding : 10px;
+  background-color : rgb(0,100,255);
+  border-radius : 10px;
+  color : white ;
+  border : none;
+}
+form > span
+{
+  display : flex;
+  gap : 20px;
+  padding : 5px;
+}
+form>span>input{
+  flex-grow : 3;
+  border-radius : 5px;
+  padding : 5px;
+  border : 1px solid lightgray;
+}
+form >span>label{
+  width : 30%;
+  align-self : center;
+}
+ul~h1{
+  position : fixed;
+  top : 89%;
+  border : 3px solid black;
+  background-color : whitesmoke;
+  border-color : gray;
+  padding : 10px;
+  border-top-left-radius : 10px;
+  border-top-right-radius : 10px;
+}
+ul{
+  display : flex;
+  flex-direction : column;
+  padding : 40px;
+  width : 100%;
+  align-items: center;
+  gap : 10px;
+}
+ul > li{
+  display : flex;
+  background-color : lightgray;
+  padding : 20px;
+  width : 35%;
+  justify-content: flex-end;
+  gap : 30px;
+  align-items : center;
+  border-radius: 10px;
+}
+ul>li:hover{
+  box-shadow : 5px 5px 15px rgba(0,0,0.5);
+  border-color : lightgray;
+
+}
+ul>li>button{
+  background-color : rgb(0,100,255);
+  color : white;
+  border : none;
+  padding : 8px;
+  border-radius : 5px;
+  width : 70px;
+}
+#but2:hover{
+  background-color : rgb(242,0,60)
+}
+#but1:hover{
+  background-color : rgb(50,205,50)
+}
+li>input {
+  width : 70px;
+  align-self : center;
+  padding : 1%;
+  margin-left : 40px;
+  border : none;
+  border-radius : 10px;
+}
+
+#b3
+{
+  display : flex;
+  justify-content : center;
+  align-items : center;
+  gap : 30px;
+}
+#b1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;      
+}
